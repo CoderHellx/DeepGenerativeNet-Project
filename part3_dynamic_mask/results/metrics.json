@@ -1,0 +1,47 @@
+{
+  "images": "StyleGAN2-FFHQ samples (part4_full_method/src/part3_examples.py)",
+  "parser": "BiSeNet, zllrunning/face-parsing.PyTorch, checkpoint 79999_iter.pth, 19 CelebAMask-HQ classes",
+  "arcface": "InsightFace buffalo_l recognition model w600k_r50 (ArcFace)",
+  "method": {
+    "dynamic_mask": "dilate(M_orig union M_edit) intersect attribute_zone",
+    "dilate_radius_px": 8,
+    "eyeglasses_zone_radius_px": 26,
+    "smile_zone_radius_px": 18,
+    "identity_loss": "1 - cosine(ArcFace(original), ArcFace(edited))"
+  },
+  "image_size": 512,
+  "selection": {
+    "subject": "data/examples/subject.jpg",
+    "donor": "data/examples/glasses_donor.jpg",
+    "other": "data/examples/other_identity.jpg",
+    "reused": "True"
+  },
+  "eyeglasses_class_pixels_on_edit": 12626,
+  "eyeglasses_class_pixels_on_original": 0,
+  "eyeglasses_coverage_static": 0.33541897671471566,
+  "eyeglasses_coverage_dynamic": 1.0,
+  "smile_new_pixels": 531,
+  "smile_coverage_static": 0.9077212806026366,
+  "smile_coverage_dynamic": 1.0,
+  "identity": {
+    "original": {
+      "cosine": 0.9999999999980002,
+      "identity_loss": 1.9998447342572945e-12
+    },
+    "eyeglasses": {
+      "cosine": 0.6293049268355528,
+      "identity_loss": 0.37069507316444716
+    },
+    "smile": {
+      "cosine": 0.8776917208101387,
+      "identity_loss": 0.12230827918986131
+    },
+    "other": {
+      "cosine": 0.008600606360847522,
+      "identity_loss": 0.9913993936391525
+    }
+  },
+  "providers": [
+    "CPUExecutionProvider"
+  ]
+}

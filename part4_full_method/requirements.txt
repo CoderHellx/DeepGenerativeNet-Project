@@ -1,0 +1,17 @@
+# Install PyTorch and torchvision with CUDA first. Then:
+#   pip install -r requirements.txt
+#   pip install --no-deps facenet-pytorch
+# facenet-pytorch pins an old PyTorch, so it is installed without dependencies.
+numpy
+pillow
+matplotlib
+scipy
+opencv-python
+click
+requests
+ninja
+onnx
+onnx2torch
+lpips
+pytorch-fid
+transformers<5

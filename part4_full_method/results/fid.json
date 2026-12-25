@@ -1,0 +1,107 @@
+[
+ {
+  "attribute": "none",
+  "method": "no edit",
+  "fid": 7.1948313200490475
+ },
+ {
+  "attribute": "smile",
+  "method": "sefa",
+  "fid": 10.609415887669229
+ },
+ {
+  "attribute": "smile",
+  "method": "sefa_layers",
+  "fid": 9.967298113301524
+ },
+ {
+  "attribute": "smile",
+  "method": "lelsd",
+  "fid": 7.841409665788433
+ },
+ {
+  "attribute": "smile",
+  "method": "id",
+  "fid": 7.801066992516297
+ },
+ {
+  "attribute": "smile",
+  "method": "mask",
+  "fid": 7.619057611990911
+ },
+ {
+  "attribute": "smile",
+  "method": "full",
+  "fid": 7.642071079764435
+ },
+ {
+  "attribute": "eyeglasses",
+  "method": "sefa",
+  "fid": 9.061796885588478
+ },
+ {
+  "attribute": "eyeglasses",
+  "method": "sefa_layers",
+  "fid": 8.778266176869096
+ },
+ {
+  "attribute": "eyeglasses",
+  "method": "warm",
+  "fid": 10.273269006808107
+ },
+ {
+  "attribute": "eyeglasses",
+  "method": "lelsd",
+  "fid": 7.870715319113913
+ },
+ {
+  "attribute": "eyeglasses",
+  "method": "id",
+  "fid": 9.394547819692974
+ },
+ {
+  "attribute": "eyeglasses",
+  "method": "mask",
+  "fid": 8.1119801494321
+ },
+ {
+  "attribute": "eyeglasses",
+  "method": "full",
+  "fid": 8.360364895679822
+ },
+ {
+  "attribute": "hat",
+  "method": "sefa",
+  "fid": 10.573911743143952
+ },
+ {
+  "attribute": "hat",
+  "method": "sefa_layers",
+  "fid": 7.8220923814394325
+ },
+ {
+  "attribute": "hat",
+  "method": "warm",
+  "fid": 7.513166059414516
+ },
+ {
+  "attribute": "hat",
+  "method": "lelsd",
+  "fid": 8.946004161336703
+ },
+ {
+  "attribute": "hat",
+  "method": "id",
+  "fid": 9.107006408623334
+ },
+ {
+  "attribute": "hat",
+  "method": "mask",
+  "fid": 8.074754411987158
+ },
+ {
+  "attribute": "hat",
+  "method": "full",
+  "fid": 7.6241191216684
+ }
+]

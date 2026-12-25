@@ -1,0 +1,7 @@
+__pycache__/
+weights/
+third_party/
+results/cache/
+data/
+results/real_private/
+results/*.log
